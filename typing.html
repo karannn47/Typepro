@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Improve your typing speed and accuracy with free online typing tests.">
+  <title>TypePro - Typing Speed Test</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <a href="#" class="logo">Type<span>Pro.</span></a>
+  <nav>
+    <a href="#test">Typing Test</a>
+    <a href="#features">Features</a>
+  </nav>
+  <a href="#test" class="nav-button">Start Testing</a>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="tag">⌨ FREE ONLINE TYPING TEST</div>
+    <h1>Master your typing.<br><span>Unlock your speed.</span></h1>
+    <p>Test your typing speed, improve accuracy, and become a faster typist.</p>
+  </section>
+
+  <section class="test-card" id="test">
+    <div class="test-heading">
+      <div>
+        <h2>Typing Speed Test</h2>
+        <p>Type the text below as quickly as you can.</p>
+      </div>
+      <span class="live"><i></i> LIVE TEST</span>
+    </div>
+
+    <div class="settings">
+      <div class="setting-label">TEST DURATION</div>
+      <div class="time-options">
+        <button class="time-btn active" data-time="15">15s</button>
+        <button class="time-btn" data-time="30">30s</button>
+        <button class="time-btn" data-time="60">60s</button>
+        <button class="time-btn" data-time="120">120s</button>
+      </div>
+    </div>
+
+    <div class="stats">
+      <div class="stat-box">
+        <span>TIME LEFT</span>
+        <strong id="time">60s</strong>
+      </div>
+      <div class="stat-box">
+        <span>YOUR SPEED</span>
+        <strong id="wpm">0 <small>WPM</small></strong>
+      </div>
+      <div class="stat-box">
+        <span>ACCURACY</span>
+        <strong id="accuracy">100%</strong>
+      </div>
+      <div class="stat-box">
+        <span>MISTAKES</span>
+        <strong id="errors">0</strong>
+      </div>
+    </div>
+
+    <div class="progress-track">
+      <div id="progress"></div>
+    </div>
+
+    <div class="typing-area" id="text-display" aria-label="Text to type"></div>
+
+    <label class="input-label" for="typing-input">YOUR TYPING AREA</label>
+    <textarea id="typing-input" placeholder="Click here and start typing..." spellcheck="false" autocomplete="off" autocapitalize="off"></textarea>
+
+    <div class="actions">
+      <span id="status">Ready when you are!</span>
+      <button id="restart">↻ Restart Test</button>
+    </div>
+
+    <div id="result" class="result hidden" aria-live="polite"></div>
+  </section>
+
+  <section class="features" id="features">
+    <h2>Why use TypePro?</h2>
+    <div class="feature-grid">
+      <article>
+        <div class="feature-icon">⚡</div>
+        <h3>Live Speed Tracking</h3>
+        <p>See your typing speed update in real time.</p>
+      </article>
+      <article>
+        <div class="feature-icon">🎯</div>
+        <h3>Accuracy Analysis</h3>
+        <p>Track errors and improve your precision.</p>
+      </article>
+      <article>
+        <div class="feature-icon">📈</div>
+        <h3>Practice Anytime</h3>
+        <p>Build better typing habits with regular practice.</p>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <a href="#" class="logo">Type<span>Pro.</span></a>
+  <p>Practice daily. Type faster. Achieve more.</p>
+  <small>© 2026 TypePro. All rights reserved.</small>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
